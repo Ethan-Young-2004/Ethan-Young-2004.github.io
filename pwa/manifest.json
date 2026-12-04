@@ -1,7 +1,7 @@
 {
-  "name": "Hux Blog",
-  "short_name": "Hux Blog",
-  "description": "About an engineer & designer who loves web.",
+  "name": "Ethan Blog",
+  "short_name": "Ethan Blog",
+  "description": "Ethan 的学习笔记与技术记录。",
   "icons": [{
     "src": "icons/128.png",
     "sizes": "128x128",
